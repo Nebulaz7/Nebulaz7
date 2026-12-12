@@ -39,6 +39,7 @@
 --- 
 -->
 
+<!--
 ## 🛠️ Tech Stack
 
 **Languages & Frameworks:**  
@@ -65,6 +66,8 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-ff8f00?logo=tensorflow&logoColor=white)](#)
 
 ---
+
+-->
 
 ### 📈 GitHub Stats
 
